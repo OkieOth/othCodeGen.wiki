@@ -1,0 +1,6 @@
+Welcome to the othCodeGen wiki!
+
+This project aimed to simplify the creation of dao code.
+
+Later more ...
+
