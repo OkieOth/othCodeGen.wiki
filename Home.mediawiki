@@ -4,3 +4,18 @@ This project aimed to simplify the creation of dao instances to access SQL datab
 
 Currently is this project in a terrible early state. Over the next weeks I will try to implement more code generators and the related test code.
 
+    mkdir ~/myGradleRepos
+    cd othCodeGen
+    
+    cd jDaoRequirements
+    # build and publish some helper classes
+    gradle upload
+    
+    cd ../jJdbcRequirements
+    # build and publish some helper classes for the use of JDBC
+    gradle upload
+    
+    cd ../gCodeGen
+    # run code generation tests ...
+    gradle test
+    # ... and create some interesting stuff in ohtCodeGen/gCodeGen/src/generated :-)
