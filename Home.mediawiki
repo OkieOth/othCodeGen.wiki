@@ -1,6 +1,6 @@
 Welcome to the othCodeGen wiki!
 
-This project aimed to simplify the creation of dao code.
+This project aimed to simplify the creation of dao instances to access SQL databases. Beyond this it try to implements a simple way to include code generation in the standard Java build process. 
 
-Later more ...
+Currently is this project in a terrible early state. Over the next weeks I will try to implement more code generators and the related test code.
 
