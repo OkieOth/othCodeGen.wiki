@@ -18,4 +18,4 @@ Currently is this project in a terrible early state. Over the next weeks I will 
     cd ../gCodeGen
     # run code generation tests ...
     gradle test
-    # ... and create some interesting stuff in ohtCodeGen/gCodeGen/src/generated :-)
+    # ... and create some interesting stuff in gCodeGen/src/generated :-)
